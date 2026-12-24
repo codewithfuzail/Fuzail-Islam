@@ -39,7 +39,6 @@ I'm a Computer Science diploma student from Bangladesh, currently learning Pytho
 ### 📫 How to Reach Me
 - GitHub: [github.com/codewithfuzail](https://github.com/codewithfuzail)
 - YouTube: [@MathaKhataoBangla](https://www.youtube.com/@MathaKhataoBangla)
-- Email: fuzailislam026@gmail.com
 
 ---
 
