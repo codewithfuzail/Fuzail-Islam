@@ -1,48 +1,24 @@
-## 👋 Hi, I'm Fuzail
+# 👋 Hi, I'm Fuzail
 
-I'm a Computer Science diploma student from Bangladesh, currently learning Python and web development, aiming to become a Software Engineer and AI Expert. Passionate about technology and solving real-world problems through code.
+Diploma in Computer Science student from Bangladesh, learning game development and 3D modeling.
 
----
+## About Me
+- 🎓 Studying Diploma in Computer Science
+- 🎮 Learning Unity & Blender
+- 🚌 Building a Bangladeshi bus simulator game for Android
+- 🛠️ Interested in 3D modeling and game development
 
-### 🚀 About Me
-- 💻 Studying Diploma in Computer Science
-- 🐍 Learning Python (and loving it!)
-- 🌐 Learning web development (HTML, CSS, JavaScript)
-- 🤖 Interested in Artificial Intelligence & Software Development
-- 🎬 Running a Bengali quiz & riddle YouTube channel — [মাথা খাটাও](https://www.youtube.com/@MathaKhataoBangla)
-- 🌱 Always curious and learning new things
+## Featured Projects
+- [jonosheba-bus-3d](https://github.com/codewithfuzail/jonosheba-bus-3d) — Bangladeshi passenger bus 3D model for Blender, free to use with credit (CC BY 4.0)
+- [mathakhatao-quiz](https://github.com/codewithfuzail/mathakhatao-quiz) — Bengali quiz website ([live site](https://codewithfuzail.github.io/mathakhatao-quiz/))
 
----
+## Technologies & Tools
+Unity • Blender • Git & GitHub
 
-### 🧠 Featured Project
-**[মাথা খাটাও Quiz](https://codewithfuzail.github.io/mathakhatao-quiz/)** — a Bengali quiz and riddle website with 190 questions (riddles, general knowledge, fun math), levels, a timer, streaks and a 50:50 lifeline. Built with HTML, CSS and JavaScript, hosted on GitHub Pages.
-- ▶️ Play it live: https://codewithfuzail.github.io/mathakhatao-quiz/
-- 📺 Watch the channel: https://www.youtube.com/@MathaKhataoBangla
+## Goals
+- Finish a playable demo of my bus simulator
+- Get better at 3D modeling in Blender
 
----
-
-### 🛠️ Technologies & Tools
-- Programming: Python, C (basic), HTML, CSS, JavaScript
-- Tools: VS Code, Git, GitHub
-- Platforms: Windows, Linux (beginner)
-
----
-
-### 📈 Goals
-- 🔭 Build my first full Python project
-- 🧠 Dive deeper into AI and machine learning
-- 🌐 Contribute to open source
-- 🚀 Grow my quiz website and YouTube channel
-
----
-
-### 📫 How to Reach Me
+## How to Reach Me
 - GitHub: [github.com/codewithfuzail](https://github.com/codewithfuzail)
 - YouTube: [@MathaKhataoBangla](https://www.youtube.com/@MathaKhataoBangla)
-
----
-
-"Code is like magic when you know what you're doing. Keep learning, keep building."
-
-Thanks for visiting my profile! 😊
-
